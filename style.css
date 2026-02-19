@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    padding: 50px;
+}
+
+.upload-box {
+    border: 3px dashed #fff;
+    padding: 50px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    background: rgba(255,255,255,0.3);
+}
+
+.upload-box:hover {
+    background: rgba(255,255,255,0.5);
+}
+
+#fileList {
+    margin-top: 20px;
+}
